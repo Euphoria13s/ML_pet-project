@@ -1,0 +1,7 @@
+numpy
+pandas
+Pillow
+gradio
+faiss-cpu
+tensorflow
+catboost
